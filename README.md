@@ -102,14 +102,14 @@ This README is the current quick-reference for drivers, operators, pit crew, and
 
 | CAN ID | Device | Subsystem / Module | Bus | Motor Type / Arrangement | Stator Limit (A) | Supply Limit (A) | Neutral Mode | Key Config Notes |
 |---|---|---|---|---|---:|---:|---|---|
-| 0 | Front Left Drive | Swerve Front Left | CANivore (`1515Canivore`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Left side drive invert flag `false` |
-| 1 | Front Left Steer | Swerve Front Left | CANivore (`1515Canivore`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
-| 2 | Front Right Drive | Swerve Front Right | CANivore (`1515Canivore`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Right side drive invert flag `true` |
-| 3 | Front Right Steer | Swerve Front Right | CANivore (`1515Canivore`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
-| 4 | Back Left Drive | Swerve Back Left | CANivore (`1515Canivore`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Left side drive invert flag `false` |
-| 5 | Back Left Steer | Swerve Back Left | CANivore (`1515Canivore`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
-| 6 | Back Right Drive | Swerve Back Right | CANivore (`1515Canivore`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Right side drive invert flag `true` |
-| 7 | Back Right Steer | Swerve Back Right | CANivore (`1515Canivore`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
+| 0 | Front Left Drive | Swerve Front Left | CANivore (`Canivore1515`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Left side drive invert flag `false` |
+| 1 | Front Left Steer | Swerve Front Left | CANivore (`Canivore1515`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
+| 2 | Front Right Drive | Swerve Front Right | CANivore (`Canivore1515`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Right side drive invert flag `true` |
+| 3 | Front Right Steer | Swerve Front Right | CANivore (`Canivore1515`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
+| 4 | Back Left Drive | Swerve Back Left | CANivore (`Canivore1515`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Left side drive invert flag `false` |
+| 5 | Back Left Steer | Swerve Back Left | CANivore (`Canivore1515`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
+| 6 | Back Right Drive | Swerve Back Right | CANivore (`Canivore1515`) | `TalonFX_Integrated` drive | Not explicitly set in code | Not explicitly set in code | Coast | Right side drive invert flag `true` |
+| 7 | Back Right Steer | Swerve Back Right | CANivore (`Canivore1515`) | `TalonFX_Integrated` steer | 45 | Not explicitly set in code | Coast | Steer invert `false`, feedback source `FusedCANcoder` |
 | 18 | Indexer Motor | Indexer | roboRIO CAN | `TalonFXS` + `Minion_JST` | 40 | 30 | Brake | Duty-cycle output command |
 | 20 | Left Pivot Motor (Leader) | Pivot | roboRIO CAN | `TalonFX` | 60 | 40 | Brake by config; switched to Coast in `disabledInit()` | Manual voltage control; follower pair |
 | 21 | Right Pivot Motor (Follower) | Pivot | roboRIO CAN | `TalonFX` follower (Opposed) | 60 | 40 | Brake by config; switched to Coast in `disabledInit()` | Follows ID 20 with `MotorAlignmentValue.Opposed` |
@@ -123,10 +123,10 @@ This README is the current quick-reference for drivers, operators, pit crew, and
 
 | CAN ID | Device | Module | Bus | Notes |
 |---|---|---|---|---|
-| 10 | CANcoder | Front Left | CANivore (`1515Canivore`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
-| 11 | CANcoder | Front Right | CANivore (`1515Canivore`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
-| 12 | CANcoder | Back Left | CANivore (`1515Canivore`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
-| 13 | CANcoder | Back Right | CANivore (`1515Canivore`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
+| 10 | CANcoder | Front Left | CANivore (`Canivore1515`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
+| 11 | CANcoder | Front Right | CANivore (`Canivore1515`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
+| 12 | CANcoder | Back Left | CANivore (`Canivore1515`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
+| 13 | CANcoder | Back Right | CANivore (`Canivore1515`) | Encoder invert flag `false`; code-side offset in `TunerConstants` |
 
 ## Vision Notes
 

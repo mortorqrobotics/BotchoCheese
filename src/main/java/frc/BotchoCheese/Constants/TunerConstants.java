@@ -70,7 +70,7 @@ public class TunerConstants {
 
     // CAN bus that the devices are located on;
     // All swerve devices must share the same CAN bus
-    public static final CANBus kCANBus = new CANBus("1515Canivore");
+    public static final CANBus kCANBus = new CANBus("Canivore1515");
 
     // Theoretical free speed (m/s) at 12 V applied output;
     // This needs to be tuned to your individual robot
@@ -127,7 +127,7 @@ public class TunerConstants {
 
     // Front Left
     private static final int kFrontLeftDriveMotorId = 0;
-    private static final int kFrontLeftSteerMotorId = 1;
+    private static final int kFrontLeftSteerMotorId = 5;
     private static final int kFrontLeftEncoderId = 10;
     private static final Angle kFrontLeftEncoderOffset = Rotations.of(-0.416015625);
     private static final boolean kFrontLeftSteerMotorInverted = false;
@@ -149,7 +149,7 @@ public class TunerConstants {
 
     // Back Left
     private static final int kBackLeftDriveMotorId = 4;
-    private static final int kBackLeftSteerMotorId = 5;
+    private static final int kBackLeftSteerMotorId = 1;
     private static final int kBackLeftEncoderId = 12;
     private static final Angle kBackLeftEncoderOffset = Rotations.of(-0.296875);
     private static final boolean kBackLeftSteerMotorInverted = false;

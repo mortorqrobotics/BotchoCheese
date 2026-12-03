@@ -194,6 +194,7 @@ public class RobotContainer {
     }
 
     private void configureDriverBindings() {
+        System.out.println("Driver bindings configured;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;");
         // Left stick commands translation, right stick commands rotation.
         drivetrain.setDefaultCommand(
             drivetrain.applyRequest(() ->
@@ -202,6 +203,7 @@ public class RobotContainer {
                     .withRotationalRate(-applyDriveDeadband(JOYSTICK1_CONTROLLER.getRightX()) * MaxAngularRate)
             )
         );
+        System.out.println((JOYSTICK1_CONTROLLER.getLeftY()) + "[][][][][][][][][][][][][][][][[][][][][][][]][][][][][][][][][][][][][][");
 
         JOYSTICK1_CONTROLLER.x().whileTrue(drivetrain.applyRequest(() -> brake));
 
