@@ -28,6 +28,9 @@ import frc.BotchoCheese.Constants.RobotMap;
 import frc.BotchoCheese.Utils.LimelightHelpers;
 import frc.BotchoCheese.Subsystems.CANdleLight;
 
+import edu.wpi.first.math.geometry.Pose2d;
+import edu.wpi.first.networktables.StructPublisher;
+
 public class Robot extends TimedRobot {
   private static final long LIMELIGHT_DISABLED_THROTTLE = 100;
   private static final long LIMELIGHT_ENABLED_THROTTLE = 0;
@@ -54,6 +57,7 @@ public class Robot extends TimedRobot {
   private DoublePublisher poseXPublisher;
   private DoublePublisher poseYPublisher;
   private DoublePublisher poseHeadingDegPublisher;
+  private StructPublisher<Pose2d> robotPosePublisher;
 
   public Robot() {
     m_robotContainer = new RobotContainer();
@@ -73,6 +77,7 @@ public class Robot extends TimedRobot {
     poseXPublisher = poseTable.getDoubleTopic("X").publish();
     poseYPublisher = poseTable.getDoubleTopic("Y").publish();
     poseHeadingDegPublisher = poseTable.getDoubleTopic("HeadingDeg").publish();
+    robotPosePublisher = poseTable.getStructTopic("RobotPose", Pose2d.struct).publish();
   }
 
   private void publishLimelightCameraStream() {
@@ -150,6 +155,7 @@ public class Robot extends TimedRobot {
     }
 
     var pose = RobotContainer.drivetrain.getPose();
+    robotPosePublisher.set(pose);
     m_field.setRobotPose(pose);
     publishLimelightRawFieldPose();
     poseXPublisher.set(pose.getX());
