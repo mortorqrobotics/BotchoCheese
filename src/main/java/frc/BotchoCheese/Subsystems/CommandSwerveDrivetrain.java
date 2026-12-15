@@ -325,9 +325,6 @@ public class CommandSwerveDrivetrain extends TunerSwerveDrivetrain implements Su
 
     @Override
     public void periodic() {
-        // Encapsulates drivetrain code from Robot Periodic to Drivetrain Periodic.
-        visionUpdateFromLimelight();
-
         /*
         * Apply operator perspective on code restart or when disabled to ensure
         * field-centric forward direction updates safely without altering mid-match driving.
